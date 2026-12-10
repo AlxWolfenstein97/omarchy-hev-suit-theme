@@ -252,8 +252,7 @@ full wipe: `…/<plugin>/uninstall.sh --yes`.
 ### Agent / desktop bridge
 
 - **[OMCP](https://github.com/btsouth/omarchy-omcp)** — MCP desktop bridge
-  (themes, windows, apps, …):  
-  `omarchy plugin add https://github.com/btsouth/omarchy-omcp --enable`
+  (themes, windows, apps, …).
 
 Browse more on the [Omarchy Plugins](https://plugins.omarchy.org/) site.
 
