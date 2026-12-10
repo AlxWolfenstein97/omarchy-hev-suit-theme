@@ -36,7 +36,7 @@ Suit** (`omarchy-hev-suit-theme` → `hev-suit`) and they can coexist.
 
 ## Install
 
-It's in Omarchy's [theme gallery](https://omarchy.org/themes/). Open the Omarchy menu (`Super + Alt + Space`), pick **Install > Style >
+It's in Omarchy's [theme gallery](https://omarchy.org/themes/). Open the Omarchy menu, pick **Install > Style >
 Theme** and paste this address:
 
 ```
