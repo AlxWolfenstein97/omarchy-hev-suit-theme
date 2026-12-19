@@ -72,43 +72,12 @@ ship as `omarchy.webp` (Catppuccin's, for example): Omarchy's `logo.svg` in
 for anyone who'd rather have plain colors that match the theme. It stays
 completely still: no intro, no loop.
 
-## About and screensaver art (optional)
+## There's more
 
-Omarchy's About screen and screensaver can show this theme's own text art. To
-use it, paste:
+Everything above is Omarchy's own way of applying a theme. These extras go further, and each is optional.
 
-```bash
-cp ~/.config/omarchy/themes/hev-suit/about.txt ~/.config/omarchy/branding/about.txt
-cp ~/.config/omarchy/themes/hev-suit/screensaver.txt ~/.config/omarchy/branding/screensaver.txt
-```
-
-Skip this if you already have your own art in `~/.config/omarchy/branding/`,
-or back it up first: that folder is really meant for *your* marks, and
-there's no need to bring mine. Run the two lines again whenever you come back
-to this theme. You can also change the text by hand in **Appearance >
-Branding > About** (or **Screensaver**) **> Edit Text**.
-
-The `logo.png` and `icon.png` files are the same marks as pictures, for this
-page and for **Set From Image**. In my experience Omarchy's picture-to-text
-step is a bit finicky with color and boxes, so the text files are the good
-path.
-
-## Sounds (optional)
-
-This theme carries four HEV voice lines in `sounds/`: login, low battery,
-update finished, and a wrong password on the lock screen. Themes in Omarchy's
-gallery can't run code, so playing them is set up separately:
-
-- **[HEV Suit sound hooks](https://github.com/AlxWolfenstein97/omarchy-hev-suit-sound-hooks)** plays the
-  login, battery and update lines. Its README walks you through it.
-- **[Lock Sound](https://github.com/AlxWolfenstein97/omarchy-lock-sound)** adds the wrong-password line
-  to the lock screen.
-
-Lovingly voiced by **Kerensa "Goth_Lady1987" Hayes**, cut down here by
-**Alex_Wolfenstein97**. The full pack is on the Steam Workshop:
-[GothLady's HEV Suit Voice](https://steamcommunity.com/sharedfiles/filedetails/?id=2877289836).
-
-## Make the rest of the desktop match
+<details>
+<summary><strong>Make the rest of the desktop match</strong> (my plugins, for every theme)</summary>
 
 The theme already colors everything Omarchy themes. These plugins of mine
 carry the same colors further, and they work with every theme, not just this
@@ -181,7 +150,7 @@ Someone else's plugin, gladly:
 Browse more on the [Omarchy plugin marketplace](https://plugins.omarchy.org/),
 or see [just mine](https://plugins.omarchy.org/?author=AlxWolfenstein97#catalog), hearts and all.
 
-## Why the plugins exist
+### Why the plugins exist
 
 Black Mesa sits in the same lane as
 [Asphalt Legends](https://github.com/AlxWolfenstein97/omarchy-asphalt-legends-theme)
@@ -190,6 +159,50 @@ extenders that carry the same colors farther across the desktop. Build one good
 theme, build good extenders, build more good themes that work as a base *and*
 with the extenders — then circle back. Same workshop energy: you’re not modding
 a game, you’re modding the *system*.
+
+</details>
+
+<details>
+<summary><strong>This theme's About and screensaver art</strong></summary>
+
+Omarchy's About screen and screensaver can show this theme's own text art. To
+use it, paste:
+
+```bash
+cp ~/.config/omarchy/themes/hev-suit/about.txt ~/.config/omarchy/branding/about.txt
+cp ~/.config/omarchy/themes/hev-suit/screensaver.txt ~/.config/omarchy/branding/screensaver.txt
+```
+
+Skip this if you already have your own art in `~/.config/omarchy/branding/`,
+or back it up first: that folder is really meant for *your* marks, and
+there's no need to bring mine. Run the two lines again whenever you come back
+to this theme. You can also change the text by hand in **Appearance >
+Branding > About** (or **Screensaver**) **> Edit Text**.
+
+The `logo.png` and `icon.png` files are the same marks as pictures, for this
+page and for **Set From Image**. In my experience Omarchy's picture-to-text
+step is a bit finicky with color and boxes, so the text files are the good
+path.
+
+</details>
+
+<details>
+<summary><strong>The HEV suit's sounds</strong></summary>
+
+This theme carries four HEV voice lines in `sounds/`: login, low battery,
+update finished, and a wrong password on the lock screen. Themes in Omarchy's
+gallery can't run code, so playing them is set up separately:
+
+- **[HEV Suit sound hooks](https://github.com/AlxWolfenstein97/omarchy-hev-suit-sound-hooks)** plays the
+  login, battery and update lines. Its README walks you through it.
+- **[Lock Sound](https://github.com/AlxWolfenstein97/omarchy-lock-sound)** adds the wrong-password line
+  to the lock screen.
+
+Lovingly voiced by **Kerensa "Goth_Lady1987" Hayes**, cut down here by
+**Alex_Wolfenstein97**. The full pack is on the Steam Workshop:
+[GothLady's HEV Suit Voice](https://steamcommunity.com/sharedfiles/filedetails/?id=2877289836).
+
+</details>
 
 ## Taste
 
