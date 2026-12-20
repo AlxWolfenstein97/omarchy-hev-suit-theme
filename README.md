@@ -148,13 +148,11 @@ or see [just mine](https://plugins.omarchy.org/?author=AlxWolfenstein97#catalog)
 
 ### Why the plugins exist
 
-Black Mesa sits in the same lane as
-[Asphalt Legends](https://github.com/AlxWolfenstein97/omarchy-asphalt-legends-theme)
-— palette + assets that play nice with Omarchy’s stock theming, then optional
-extenders that carry the same colors farther across the desktop. Build one good
-theme, build good extenders, build more good themes that work as a base *and*
-with the extenders — then circle back. Same workshop energy: you’re not modding
-a game, you’re modding the *system*.
+Same lane as
+[Asphalt Legends](https://github.com/AlxWolfenstein97/omarchy-asphalt-legends-theme):
+a theme that sits well in Omarchy's own theming, and plugins that carry its
+colors further, for every theme. [Chroma's README](https://github.com/AlxWolfenstein97/chroma#why-these-plugins-exist-no-reason-left-for-gray) tells the whole story.
+
 
 </details>
 
