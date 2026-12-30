@@ -60,11 +60,11 @@ Coming back to it later? Pick **HEV Suit** in **Appearance > Theme**.
 **Appearance > Background**, or `omarchy theme bg next`.
 
 Each wallpaper but the last starts with a short intro clip: the picture
-brightens in from dark and drifts into place. The first one also has a slow
-loop. I'm mostly blind, so they look
-cool to me, but a well-sighted person might fairly call them trash. If that's
-you: swap in your own, or turn intros off with
-`omarchy theme bg intro disable`.
+brightens in from dark and settles into place. The first one also has a calm
+loop, where the picture stays still and the fire flickers.
+I'm mostly blind, so they look cool to me, but a well-sighted person might
+fairly call them trash. If that's you: swap in your own, or turn intros off
+with `omarchy theme bg intro disable`.
 
 **The last wall** is the same OMARCHY wordmark wall Omarchy's own stock themes
 ship as `omarchy.webp` (Catppuccin's, for example): Omarchy's `logo.svg` in
@@ -139,9 +139,6 @@ Each plugin's README covers installing and removing it on its own.
 
 Someone else's plugin, gladly:
 
-- **[OMCP](https://github.com/btsouth/omarchy-omcp):** an MCP desktop bridge
-  that lets an AI agent switch themes, arrange windows and take screenshots,
-  which is how this theme gets checked and shot.
 
 Browse more on the [Omarchy plugin marketplace](https://plugins.omarchy.org/),
 or see [just mine](https://plugins.omarchy.org/?author=AlxWolfenstein97#catalog), hearts and all.
@@ -251,6 +248,28 @@ Intros live in `backgrounds/intros/<wallpaper-stem>.mp4` and play when you
 switch to the theme or to that wallpaper. The loop lives in
 `backgrounds/loops/<wallpaper-stem>.mp4` and plays after the intro (not on
 battery, with animations off, or in a virtual machine).
+
+### Where the colors come from
+
+| Color | Where it's from |
+|-------|-----------------|
+| `accent`, `orange` `#FF8A28` | The orange of the suit itself, brightened for the screen |
+| `yellow` `#EDB21E` | The health and ammo numbers on the HUD, which measure `#E8AB11` |
+| `cyan` `#40D4F0` | The blue glow of the facility's lobby and monitors; the second border color |
+| `background` `#1D1714` | A warm near-black, like the facility with the lights out |
+
+The rest is tuned to sit with those and stay readable.
+
+### The clips and wallpapers
+
+No health bars, scores or menus in any wallpaper: that's the rule for this
+whole series. The first one is cropped from the
+game's wide banner art and the others are store screenshots.
+
+A small script of mine renders the clips. An intro ends on the exact
+wallpaper, so nothing jumps when it stops, and a loop starts and ends on it
+too. In the loop the picture itself never moves, only light does. Omarchy's own
+Catppuccin clips set the bar for calm.
 
 </details>
 
