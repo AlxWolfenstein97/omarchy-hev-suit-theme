@@ -67,6 +67,7 @@ Coming back to it later? Pick **HEV Suit** in **Appearance > Theme**.
 | 3 | The way into Xen |
 | 4 | The helipad in the canyon |
 | 5 | A red cavern on Xen |
+| logo | `omarchy-styled.webp`: the OMARCHY wordmark on the suit's display, over a heartbeat |
 | last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
 
 Each wallpaper but the last starts with a short intro clip: the picture boots
